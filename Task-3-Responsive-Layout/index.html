@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Responsive Dashboard</h1>
+    </header>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>Menu</h2>
+            <ul>
+                <li onclick="showContent('dashboard')">Dashboard</li>
+                <li onclick="showContent('profile')">Profile</li>
+                <li onclick="showContent('settings')">Settings</li>
+                <li onclick="showContent('logout')">Logout</li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <div id="dashboard" class="content-box active">
+                <h2>Dashboard</h2>
+                <p>Welcome to the dashboard. Here you can see an overview of activity.</p>
+            </div>
+
+            <div id="profile" class="content-box">
+                <h2>Profile</h2>
+                <p>This section contains user profile information.</p>
+            </div>
+
+            <div id="settings" class="content-box">
+                <h2>Settings</h2>
+                <p>Here you can update preferences and configurations.</p>
+            </div>
+
+            <div id="logout" class="content-box">
+                <h2>Logout</h2>
+                <p>You have been safely logged out.</p>
+            </div>
+        </main>
+
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 Responsive Layout Demo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

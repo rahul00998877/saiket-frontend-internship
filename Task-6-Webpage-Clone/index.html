@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova – Modern Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">TechNova</h2>
+        <ul>
+            <li onclick="goSection('hero')">Home</li>
+            <li onclick="goSection('features')">Features</li>
+            <li onclick="goSection('testimonials')">Reviews</li>
+            <li onclick="goSection('contact')">Contact</li>
+        </ul>
+        <button onclick="goSection('contact')">Get Started</button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-text">
+            <h1>Build Faster. Scale Smarter.</h1>
+            <p>
+                TechNova helps teams build secure, scalable, and high-performance
+                applications with ease.
+            </p>
+            <div class="hero-buttons">
+                <button onclick="startTrial()">Start Free Trial</button>
+                <button class="secondary" onclick="goSection('features')">Learn More</button>
+            </div>
+        </div>
+
+        <div class="hero-img">
+            <img src="https://images.unsplash.com/photo-1581091870627-3c7d02d5c4cf?auto=format&fit=crop&w=800&q=80"
+                 alt="Technology Illustration">
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <h2>Why Choose TechNova?</h2>
+
+        <div class="feature-cards">
+            <div class="card" onclick="featureClick('Fast Performance')">
+                <span>⚡</span>
+                <h3>Fast Performance</h3>
+                <p>Optimized architecture for speed.</p>
+            </div>
+
+            <div class="card" onclick="featureClick('Secure Platform')">
+                <span>🔒</span>
+                <h3>Secure</h3>
+                <p>Enterprise-grade security.</p>
+            </div>
+
+            <div class="card" onclick="featureClick('Scalable System')">
+                <span>📈</span>
+                <h3>Scalable</h3>
+                <p>Grows with your business.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <h2>What Users Say</h2>
+
+        <div class="testimonial-cards">
+            <div class="t-card">
+                <p>“TechNova boosted our productivity massively.”</p>
+                <h4>— Product Manager</h4>
+            </div>
+            <div class="t-card">
+                <p>“Simple UI with powerful features.”</p>
+                <h4>— Frontend Developer</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Get in Touch</h2>
+
+        <div class="contact-box">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <textarea id="message" placeholder="Your Message"></textarea>
+            <button onclick="submitForm()">Submit</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 TechNova. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
